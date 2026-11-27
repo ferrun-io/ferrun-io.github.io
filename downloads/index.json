@@ -1,12 +1,12 @@
 {
-  "v0.0.65": {
-    "ferrun-pipeline-0.0.65-x86_64-unknown-linux-gnu.tgz": 740759,
-    "ferrun-pipeline-0.0.65-x86_64-unknown-linux-gnu.tgz.sha256": 118,
-    "ferrun-v0.0.65-x86_64-unknown-linux-gnu": 18751968,
-    "ferrun-v0.0.65-x86_64-unknown-linux-gnu.sha256": 106,
-    "ferrun-v0.0.65-x86_64-unknown-linux-gnu.tar.gz": 34489450,
-    "ferrun-v0.0.65-x86_64-unknown-linux-gnu.tar.gz.sha256": 113,
-    "ferrun_pipeline-0.0.65-cp310-abi3-linux_x86_64.whl": 701761,
-    "ferrun_pipeline-0.0.65-cp310-abi3-linux_x86_64.whl.sha256": 117
+  "v0.0.68": {
+    "ferrun-pipeline-0.0.68-x86_64-unknown-linux-gnu.tgz": 740781,
+    "ferrun-pipeline-0.0.68-x86_64-unknown-linux-gnu.tgz.sha256": 118,
+    "ferrun-v0.0.68-x86_64-unknown-linux-gnu": 18752160,
+    "ferrun-v0.0.68-x86_64-unknown-linux-gnu.sha256": 106,
+    "ferrun-v0.0.68-x86_64-unknown-linux-gnu.tar.gz": 34489037,
+    "ferrun-v0.0.68-x86_64-unknown-linux-gnu.tar.gz.sha256": 113,
+    "ferrun_pipeline-0.0.68-cp310-abi3-linux_x86_64.whl": 701759,
+    "ferrun_pipeline-0.0.68-cp310-abi3-linux_x86_64.whl.sha256": 117
   }
 }
