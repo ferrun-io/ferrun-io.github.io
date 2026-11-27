@@ -1,12 +1,30 @@
 {
   "v0.0.62": {
+    "ferrun-pipeline-0.0.62-aarch64-apple-darwin.tgz": 590777,
+    "ferrun-pipeline-0.0.62-aarch64-apple-darwin.tgz.sha256": 114,
+    "ferrun-pipeline-0.0.62-aarch64-pc-windows-msvc.tgz": 499996,
+    "ferrun-pipeline-0.0.62-aarch64-pc-windows-msvc.tgz.sha256": 117,
+    "ferrun-pipeline-0.0.62-aarch64-unknown-linux-gnu.tgz": 715378,
+    "ferrun-pipeline-0.0.62-aarch64-unknown-linux-gnu.tgz.sha256": 119,
     "ferrun-pipeline-0.0.62-x86_64-unknown-linux-gnu.tgz": 740803,
     "ferrun-pipeline-0.0.62-x86_64-unknown-linux-gnu.tgz.sha256": 118,
+    "ferrun-v0.0.62-aarch64-apple-darwin.tar.gz": 29794063,
+    "ferrun-v0.0.62-aarch64-apple-darwin.tar.gz.sha256": 109,
+    "ferrun-v0.0.62-aarch64-pc-windows-msvc.zip": 29876487,
+    "ferrun-v0.0.62-aarch64-pc-windows-msvc.zip.sha256": 109,
+    "ferrun-v0.0.62-aarch64-unknown-linux-gnu.tar.gz": 34527653,
+    "ferrun-v0.0.62-aarch64-unknown-linux-gnu.tar.gz.sha256": 114,
     "ferrun-v0.0.62-x86_64-unknown-linux-gnu": 18748144,
     "ferrun-v0.0.62-x86_64-unknown-linux-gnu.sha256": 106,
     "ferrun-v0.0.62-x86_64-unknown-linux-gnu.tar.gz": 34478445,
     "ferrun-v0.0.62-x86_64-unknown-linux-gnu.tar.gz.sha256": 113,
+    "ferrun_pipeline-0.0.62-cp310-abi3-linux_aarch64.whl": 676930,
+    "ferrun_pipeline-0.0.62-cp310-abi3-linux_aarch64.whl.sha256": 118,
     "ferrun_pipeline-0.0.62-cp310-abi3-linux_x86_64.whl": 701757,
-    "ferrun_pipeline-0.0.62-cp310-abi3-linux_x86_64.whl.sha256": 117
+    "ferrun_pipeline-0.0.62-cp310-abi3-linux_x86_64.whl.sha256": 117,
+    "ferrun_pipeline-0.0.62-cp310-abi3-macosx_11_0_arm64.whl": 559228,
+    "ferrun_pipeline-0.0.62-cp310-abi3-macosx_11_0_arm64.whl.sha256": 122,
+    "ferrun_pipeline-0.0.62-cp310-abi3-win_arm64.whl": 448865,
+    "ferrun_pipeline-0.0.62-cp310-abi3-win_arm64.whl.sha256": 114
   }
 }
