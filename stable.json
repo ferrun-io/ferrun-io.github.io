@@ -6,31 +6,31 @@
       {
         "components": [
           {
-            "bytes": 18748144,
-            "file": "ferrun-v0.0.62-x86_64-unknown-linux-gnu",
+            "bytes": 18751968,
+            "file": "ferrun-v0.0.65-x86_64-unknown-linux-gnu",
             "kind": "ferrun",
-            "sha256": "9e81129e98c739c53a8e7a834a72468f7df4dc84d133ec26a2a8c50013cead1b"
+            "sha256": "a7a9b6580fbbfe9577d782fa06e0ed83f9b6b2ac3fcf49f678acab080e3e8d1f"
           },
           {
-            "bytes": 24494512,
-            "file": "executor-v0.0.62-x86_64-unknown-linux-gnu",
+            "bytes": 24494504,
+            "file": "executor-v0.0.65-x86_64-unknown-linux-gnu",
             "kind": "executor",
-            "sha256": "32aa9a6e8afdf8a90123aead4b3e498767a622f9b3a76032620aed8cc509ea26"
+            "sha256": "3c68ff804ea96037b722e04db8f11ec8e46a36d3e82339eace24b68e83d8fe2f"
           },
           {
-            "bytes": 55791328,
-            "file": "control-plane-v0.0.62-x86_64-unknown-linux-gnu",
+            "bytes": 55815096,
+            "file": "control-plane-v0.0.65-x86_64-unknown-linux-gnu",
             "kind": "control-plane",
-            "sha256": "e3ec11cf7f800dfb10ac971df5e45e1c3d16278e7e21584991d292e7e1ddd3b7"
+            "sha256": "174d24bf8cd2dd25270ccc663b5d4eaaea322a386878052dfa9cbd7eb4da2dfd"
           }
         ],
         "runner_version": "2.338.2",
-        "source_commit": "d102555f6fa94114ab600cde0c319aff64544326",
+        "source_commit": "c9b35d0a0d5088d98140d5589fcc5400c8749979",
         "stable": true,
         "target": "x86_64-unknown-linux-gnu",
-        "version": "0.0.62"
+        "version": "0.0.65"
       }
     ]
   },
-  "signature": "NOZU9m1ikPFBm2Cn5oc9Xodm4sNwBD8LIUZFJsiXiFJ0QI1zgqYMGIdUFsu9cDY1StKFhXeObzvCj7pd7Dqqf9+ZXlnHL+ZjYIZTGAzSXmBqDwprUBGeaoyoy3MAhmhzubCZAD17fgsSwPYuuRfp6WjD9pzQJVRE+5dhVCgFdJhFdbRT3M8L/NCYuLll6dBfv+YYWlr87n/H6zB1Mzl010SrZrxZ8SZt1nycG7ztBrtbNllBceLSWTmQMIJlsjsBU2l99Wi2KdbWUxOIowbgNNzwsMO6eZBN1vhPX1yDFxCCfN++bwjeGcjnHmdXGNJKdbpy+qawlsgMqL44A1MRVQ=="
+  "signature": "UxyrQSVafe1BYQ7DorH2rD/QtEviB7Afajch9IS5dDGqhNaZGj1J4zqVxeQxidQqR6Sa7ZixG5u78wsvmPfoS0qVS4K3F79ZbFagsMPd53RwCSQNfHamiSMmrAZNYqkUGBmGWxZHOWRs0maVF4sDinLq2OQqSOGifWLKjFkNlLTuwLf1zAh5nAYfOM6Ka/wf/GKFV6h4qlcwqZuf0SzLKL4TzkjCyqCc/JkEO2wBqaXEcsJ7x4BJRDzNZHxdNklTeuWeiUjmHp1GJNkfOQeoXPjC4pEqjD5pb6LnJkB7UoeHIGF8TMll2EJ5iOBl2dnI4at060hQjBXa0TPdjycXDw=="
 }

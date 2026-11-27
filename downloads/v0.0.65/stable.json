@@ -1,0 +1,36 @@
+{
+  "algorithm": "RS256",
+  "payload": {
+    "format": 1,
+    "releases": [
+      {
+        "components": [
+          {
+            "bytes": 18751968,
+            "file": "ferrun-v0.0.65-x86_64-unknown-linux-gnu",
+            "kind": "ferrun",
+            "sha256": "a7a9b6580fbbfe9577d782fa06e0ed83f9b6b2ac3fcf49f678acab080e3e8d1f"
+          },
+          {
+            "bytes": 24494504,
+            "file": "executor-v0.0.65-x86_64-unknown-linux-gnu",
+            "kind": "executor",
+            "sha256": "3c68ff804ea96037b722e04db8f11ec8e46a36d3e82339eace24b68e83d8fe2f"
+          },
+          {
+            "bytes": 55815096,
+            "file": "control-plane-v0.0.65-x86_64-unknown-linux-gnu",
+            "kind": "control-plane",
+            "sha256": "174d24bf8cd2dd25270ccc663b5d4eaaea322a386878052dfa9cbd7eb4da2dfd"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "c9b35d0a0d5088d98140d5589fcc5400c8749979",
+        "stable": true,
+        "target": "x86_64-unknown-linux-gnu",
+        "version": "0.0.65"
+      }
+    ]
+  },
+  "signature": "UxyrQSVafe1BYQ7DorH2rD/QtEviB7Afajch9IS5dDGqhNaZGj1J4zqVxeQxidQqR6Sa7ZixG5u78wsvmPfoS0qVS4K3F79ZbFagsMPd53RwCSQNfHamiSMmrAZNYqkUGBmGWxZHOWRs0maVF4sDinLq2OQqSOGifWLKjFkNlLTuwLf1zAh5nAYfOM6Ka/wf/GKFV6h4qlcwqZuf0SzLKL4TzkjCyqCc/JkEO2wBqaXEcsJ7x4BJRDzNZHxdNklTeuWeiUjmHp1GJNkfOQeoXPjC4pEqjD5pb6LnJkB7UoeHIGF8TMll2EJ5iOBl2dnI4at060hQjBXa0TPdjycXDw=="
+}
