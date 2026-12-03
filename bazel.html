@@ -1,0 +1,131 @@
+<!doctype html>
+<!--
+Copyright (c) 2026 Ferrun contributors. All rights reserved.
+
+Responsibility: Explain repository-scoped Bazel caching for Ferrun jobs and local builds.
+Connections: The Ferrun CLI configures workspaces; repository cache settings select
+runner disks and shared storage; the release site publishes this guide.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bazel caching · Ferrun</title>
+    <meta
+      name="description"
+      content="Configure Ferrun Cache for Bazel jobs and local builds using runner disks and shared storage."
+    />
+    <link rel="stylesheet" href="ferrun-fonts.css" />
+    <link rel="stylesheet" href="ferrun-theme.css" />
+    <link rel="stylesheet" href="ferrun-elements.css" />
+    <link rel="stylesheet" href="site.css" />
+  </head>
+  <body>
+    <header>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Downloads</a>
+        <a href="install.html">Install</a>
+        <a href="sdk.html">SDKs</a>
+        <a href="bazel.html" aria-current="page">Bazel</a>
+      </nav>
+    </header>
+    <main>
+      <h1>Cache Bazel builds with Ferrun</h1>
+      <p>
+        Run Bazel on your laptop or CI runner as usual. Ferrun Cache stores the results
+        so a later build can reuse them when its inputs match.
+      </p>
+      <h2>Use the cache in Ferrun jobs</h2>
+      <ol>
+        <li>
+          Open the repository connection in Ferrun and select
+          <strong>Ferrun Cache</strong>.
+        </li>
+        <li>
+          Keep runner disk caching enabled to reuse outputs across jobs on that machine.
+          Add shared storage to reuse outputs across machines.
+        </li>
+        <li>
+          Run <code>bazel build</code> in your workflow as usual. Ferrun prepares the
+          job's cache configuration and credentials.
+        </li>
+      </ol>
+      <p>
+        Ferrun Cache and runner disk caching default to on. Branch jobs and pull
+        requests from the repository can use the same shared storage when configured.
+        Pull requests from forks start without access. Open
+        <strong>Cache access</strong> to change who can read or save results and whether
+        they share a cache.
+      </p>
+      <p>
+        If your workflow manages its own Bazel cache, turn off Ferrun Cache on the
+        connection. New jobs retain their existing configuration; your saved Ferrun
+        cache choices remain available.
+      </p>
+      <h2>Choose shared storage</h2>
+      <p>
+        Add an HTTPS Bazel cache endpoint or an S3 bucket to the connection, or opt in
+        to Ferrun-managed S3. Laptops and runners use the same shared storage choices.
+        Each runner can also keep a local disk cache.
+      </p>
+      <p>
+        For S3, grant the runner's AWS identity access to the bucket prefix. Storage
+        credentials stay on the runner. To use R2, configure its S3-compatible endpoint
+        and credentials for the runner's storage client, then select its bucket in the
+        connection settings.
+      </p>
+      <p>
+        Ferrun checks your credentials and the repository's cache sharing rules before
+        accepting new results.
+      </p>
+      <p>
+        Run fork PRs and other untrusted jobs on separate runners without access to
+        trusted runners' disk caches or storage write credentials. The runner's own file
+        and storage permissions still apply to job scripts.
+      </p>
+      <h2>Use the cache in a local build</h2>
+      <ol>
+        <li>
+          <a href="install.html">Install Ferrun</a> and sign in to your controller with
+          access to the repository.
+        </li>
+        <li>
+          Copy the repository connection ID from the control panel. Replace
+          <code>CONNECTION_ID</code> in the commands below.
+        </li>
+        <li>
+          For shared storage, start the gateway under your build account and leave it
+          running in a separate terminal:
+        </li>
+      </ol>
+      <pre><code>ferrun bazel serve --connection CONNECTION_ID</code></pre>
+      <p>In your Bazel workspace, configure the cache and build:</p>
+      <pre><code>ferrun bazel configure --connection CONNECTION_ID
+bazel build //...</code></pre>
+      <p>
+        The gateway refreshes shared storage settings automatically. Run
+        <code>ferrun bazel configure</code> again after changing disk caching for the
+        workspace.
+      </p>
+      <h2>Cancellation and recovery</h2>
+      <p>
+        Ferrun verifies that job-owned processes have stopped before reporting
+        completion or reusing runner capacity. An interrupted upload does not publish a
+        partial cache object. A workspace or home directory is not a workload sandbox;
+        share hosts only between trusted workloads.
+      </p>
+      <details>
+        <summary>Remote build execution</summary>
+        <p>
+          Remote execution lets Bazel send build work to another machine. Ferrun Cache
+          saves results from work Bazel has already run. Setting up the cache does not
+          enable remote execution.
+        </p>
+      </details>
+      <p>
+        <a href="runtime.html">Workflow support</a> ·
+        <a href="notices.html">Third-party notices</a>
+      </p>
+    </main>
+  </body>
+</html>

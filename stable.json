@@ -6,31 +6,31 @@
       {
         "components": [
           {
-            "bytes": 18752160,
-            "file": "ferrun-v0.0.68-x86_64-unknown-linux-gnu",
+            "bytes": 19027776,
+            "file": "ferrun-v0.0.79-x86_64-unknown-linux-gnu",
             "kind": "ferrun",
-            "sha256": "0200b89bbd356a70824c3b13a9b779612f8c6fcee8bf7e3b303f815ca3e69117"
+            "sha256": "d51b1ea267b4dddea3ce2f974af8df282c77a0670e9ecb07a0461c8b3f8c9814"
           },
           {
-            "bytes": 24494512,
-            "file": "executor-v0.0.68-x86_64-unknown-linux-gnu",
+            "bytes": 24671464,
+            "file": "executor-v0.0.79-x86_64-unknown-linux-gnu",
             "kind": "executor",
-            "sha256": "39a20ff5453a75286e640086bd8c64d9b3402f1989015f8e05179e9966ca3308"
+            "sha256": "3527eefc28183c71a9968febb8b2f98594ce338611549a34fd1436c9c5f47872"
           },
           {
-            "bytes": 55814552,
-            "file": "control-plane-v0.0.68-x86_64-unknown-linux-gnu",
+            "bytes": 56528360,
+            "file": "control-plane-v0.0.79-x86_64-unknown-linux-gnu",
             "kind": "control-plane",
-            "sha256": "fdd7593366e56d56fbe6761a61a5a61e218189b279bf725faa845f9975414790"
+            "sha256": "034fdcacd9f9fb46f7de8d4b8de207ec109703b02b91b8400fabc7f1feca8e5d"
           }
         ],
         "runner_version": "2.338.2",
-        "source_commit": "1974dec18ba639349c6df9429bfd83dc20d9287b",
+        "source_commit": "c52f90dccb662301b853335b849545b4431daef3",
         "stable": true,
         "target": "x86_64-unknown-linux-gnu",
-        "version": "0.0.68"
+        "version": "0.0.79"
       }
     ]
   },
-  "signature": "JTCSPR9U2gsE3KQNY88Q4Rt1gZ1qbhN5483NlXveS1SmbUR2ZhmqV+4zuptGmK9+qufS2tuItMLn8xA2rN1MLv6KZxGO8LR16xhK7SXBlBakdBJaMcM+7ah6Ps9v/P/4V/6BkLvKN98HMp70TTC3xxk1uqWTfVCc7E9AzFXlXSKsm/rzioHgIt+d+tKoRdJXxkYK6uLsNHZ5cRit7yAhvxfkToIqyCMfWwEhWDxev36AlOxfSaA1jVEBxb97r6SS5wKTd/VMluVfx3qr28EgXzQMjXTyzjpKPAmgeQRzp9I/itMHEZilh3TorynRxYChoRibaBtdW37kBRjxGr9d4g=="
+  "signature": "r68tg+iVuA2VuRii0e5N8hpOBZjo28kqChV8SD1OjYAPiKcW4ohAFe6gx+fXPa0AdffKYi0G+iaRSBEJ4izMdGHSA4wcD9o1t9spd/HGV5GWngcPOhgCXIKhBkQUwhdsOXqjffGu9xHT296AcSatLgKoq9+CAfEm97RXrdg+gZPcVrL+AVNtHpXfAhy+MxRBxK/EG2cHSKLy1T70n2y9wdkxiE8wtjelBB7FBsXckvc43OTYMPsZgsgNRslKoTaznkLZzrehZJDCbQswO6GlsniqO2b0pb133KEoOVNmcfwgrsFKVJaLujJMaNm+ri8aB86YpbFebM7wKg1XHahoSA=="
 }
