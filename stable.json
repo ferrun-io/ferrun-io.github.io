@@ -6,166 +6,31 @@
       {
         "components": [
           {
-            "bytes": 19716112,
-            "file": "ferrun-v0.0.80-aarch64-unknown-linux-gnu",
+            "bytes": 20280776,
+            "file": "ferrun-v0.0.81-x86_64-unknown-linux-gnu",
             "kind": "ferrun",
-            "sha256": "14ac108a060fb836b3d0ccc165c9b40ae2c61356efc2e817103f746e35e73dda"
+            "sha256": "3cfcd7fff52244409fc4b08418c409af547d7a1dedef122df2a09ce7f123802e"
           },
           {
-            "bytes": 25841160,
-            "file": "executor-v0.0.80-aarch64-unknown-linux-gnu",
+            "bytes": 27588920,
+            "file": "executor-v0.0.81-x86_64-unknown-linux-gnu",
             "kind": "executor",
-            "sha256": "e572164af8c6be9e9d313884908b4845c6d0ed9762ca6ad945bb0a219c5ec569"
+            "sha256": "323831fbbcb5d5823405129ad89dae289c087279ff9887345823444b4253a6b1"
           },
           {
-            "bytes": 56888056,
-            "file": "control-plane-v0.0.80-aarch64-unknown-linux-gnu",
+            "bytes": 57907328,
+            "file": "control-plane-v0.0.81-x86_64-unknown-linux-gnu",
             "kind": "control-plane",
-            "sha256": "6358c89e5adae1fa708e7b204f8e1678f80b086f26882aa925bdc94f7c451c4d"
+            "sha256": "a34dc865b92109f42647670cec93bf7eb2afb3ef4224b6c77dfe09aa02763b8e"
           }
         ],
         "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
-        "stable": true,
-        "target": "aarch64-unknown-linux-gnu",
-        "version": "0.0.80"
-      },
-      {
-        "components": [
-          {
-            "bytes": 19507048,
-            "file": "ferrun-v0.0.80-x86_64-unknown-linux-gnu",
-            "kind": "ferrun",
-            "sha256": "c2205a1ccf040108e429f7ffd9be49d99b7731756a18f1cd2ab9881acd6a4163"
-          },
-          {
-            "bytes": 25513056,
-            "file": "executor-v0.0.80-x86_64-unknown-linux-gnu",
-            "kind": "executor",
-            "sha256": "60abf9c3388b5f2e6e9593acfe192b03129537e87a093e810283e13c1515ee59"
-          },
-          {
-            "bytes": 57416016,
-            "file": "control-plane-v0.0.80-x86_64-unknown-linux-gnu",
-            "kind": "control-plane",
-            "sha256": "141df90f188adcd6003628b27c886f693907cc52fbf7c282b917c39f7f4ffd7b"
-          }
-        ],
-        "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
+        "source_commit": "8af735d61722181fcfa2344ba5689261d2ff797c",
         "stable": true,
         "target": "x86_64-unknown-linux-gnu",
-        "version": "0.0.80"
-      },
-      {
-        "components": [
-          {
-            "bytes": 15316832,
-            "file": "ferrun-v0.0.80-aarch64-apple-darwin",
-            "kind": "ferrun",
-            "sha256": "25771cd68b281662357d7c22beba36273c9c16facf9d19c8ab0b21582a76a0bc"
-          },
-          {
-            "bytes": 20037584,
-            "file": "executor-v0.0.80-aarch64-apple-darwin",
-            "kind": "executor",
-            "sha256": "869ac16672a3551c8d632b7b00077821e9fb129a12e07d3f9d38e726ab2405c1"
-          },
-          {
-            "bytes": 47272048,
-            "file": "control-plane-v0.0.80-aarch64-apple-darwin",
-            "kind": "control-plane",
-            "sha256": "92e5f49985b53b4d04cc10cc6dbf79cf0d47cb5667b0a1e74584443fe40348a2"
-          }
-        ],
-        "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
-        "stable": true,
-        "target": "aarch64-apple-darwin",
-        "version": "0.0.80"
-      },
-      {
-        "components": [
-          {
-            "bytes": 16688888,
-            "file": "ferrun-v0.0.80-x86_64-apple-darwin",
-            "kind": "ferrun",
-            "sha256": "15d5bffda5613fbb2e4a119f61276e2630a027748e501e07d3cd2a1b80f7b07c"
-          },
-          {
-            "bytes": 21575976,
-            "file": "executor-v0.0.80-x86_64-apple-darwin",
-            "kind": "executor",
-            "sha256": "b6eee0355c902c2503694c71200b59ead9e8300c3b7839831373b48a989fc1cd"
-          },
-          {
-            "bytes": 50707136,
-            "file": "control-plane-v0.0.80-x86_64-apple-darwin",
-            "kind": "control-plane",
-            "sha256": "25f021cbf79553e38d7a8ac3857c59dce33c3eb90a5aa9714a150de82bb82091"
-          }
-        ],
-        "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
-        "stable": true,
-        "target": "x86_64-apple-darwin",
-        "version": "0.0.80"
-      },
-      {
-        "components": [
-          {
-            "bytes": 13388800,
-            "file": "ferrun-v0.0.80-aarch64-pc-windows-msvc.exe",
-            "kind": "ferrun",
-            "sha256": "f7dd6648152a8ed23771c8fb06b632b15dbb1e42d890ab2f331837a5d8ca0e17"
-          },
-          {
-            "bytes": 16909824,
-            "file": "executor-v0.0.80-aarch64-pc-windows-msvc.exe",
-            "kind": "executor",
-            "sha256": "2ef978586ab75414fdfd463a51152724ec9a4c6e312be4e9f1a314293394c3dc"
-          },
-          {
-            "bytes": 40944128,
-            "file": "control-plane-v0.0.80-aarch64-pc-windows-msvc.exe",
-            "kind": "control-plane",
-            "sha256": "6853036c15b2dba3e1614de2acc916668728b7803c35f45591973617bb3d1703"
-          }
-        ],
-        "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
-        "stable": true,
-        "target": "aarch64-pc-windows-msvc",
-        "version": "0.0.80"
-      },
-      {
-        "components": [
-          {
-            "bytes": 16087040,
-            "file": "ferrun-v0.0.80-x86_64-pc-windows-msvc.exe",
-            "kind": "ferrun",
-            "sha256": "923d01d02148720e11accd8bcadcc4413a8566223814d3f2b1b1b4ccb2db9f45"
-          },
-          {
-            "bytes": 20585472,
-            "file": "executor-v0.0.80-x86_64-pc-windows-msvc.exe",
-            "kind": "executor",
-            "sha256": "25ddc90d25c7f3e988266de53887a6a695fd48707aaf30416b7de1b29fdc8fa5"
-          },
-          {
-            "bytes": 50160640,
-            "file": "control-plane-v0.0.80-x86_64-pc-windows-msvc.exe",
-            "kind": "control-plane",
-            "sha256": "ef86b8a9258e77612ac192985f384a6e9712e8c4574cf993533cf2885ceb265c"
-          }
-        ],
-        "runner_version": "2.338.2",
-        "source_commit": "f9fcd9441d21ac13abdb8241518839b858f2d566",
-        "stable": true,
-        "target": "x86_64-pc-windows-msvc",
-        "version": "0.0.80"
+        "version": "0.0.81"
       }
     ]
   },
-  "signature": "FRk0ttKXdLvlkGfheDVxZ4cVOAMqn6GFk/p36Oflj9k2VX96uzvmCBQPIhSUsuAX8ji2EgGw7iZj9DEZlhVuxg5TC95deSmipS9gTJqrlbpypFchaHuE5hWX+2I6d+/ijGm1xgouWUD6V2ng3l8juE3Qx0DgpRaFuz7YD+3rJcZILlwzzFTuqMJjgIeX97Na/KdDAP1rj+Q+OCzRU/8LxuTNgY5/LIS2QvcjcD7vYpwa8yvuXI2jqSdHDzlINZhZQivozcVTLZNPp9HOKq/JUihqBzH5m+9PVBKIg9YC8GVgi8QriUj/4/dgMBHUoSGy+a7AwBkkSqyLdjlWZ7D56g=="
+  "signature": "g+I1t21O99aRwMiDNu79Ati2j5ZN+5Y97Jio84mFhWqZRqYeeq0lK36n3SGnRtFoJFldt82sYNm+jQmgnoLmnbmOYB4XMN0UZH/ra4AtrGofC1dwT7CwLMEx58+cawFMaaH6qPuw2Kwd3Aq555RlwCEbldjBW68xr4/427j+bgHABnnn2fC7pbE4nlgaO2cg5TUQqWgCJWThJJrJR9bLvpvPxzn1Bh/YmS4xWmfbYgWLI5FXiEniBmQbpy4FI29OXLhL5OhvViU5NJGQhybH/QLD56piTlnAUjj2kqwN0zFdB2ucpswr8kMftPxmS00v1VY7HrGRovwsZeKb1taIhg=="
 }
