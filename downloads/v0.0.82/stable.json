@@ -1,0 +1,171 @@
+{
+  "algorithm": "RS256",
+  "payload": {
+    "format": 1,
+    "releases": [
+      {
+        "components": [
+          {
+            "bytes": 20524744,
+            "file": "ferrun-v0.0.82-x86_64-unknown-linux-gnu",
+            "kind": "ferrun",
+            "sha256": "69ae65a7b1d69ce3651afac4706555003658959d12530c3621e0d814fb2aec23"
+          },
+          {
+            "bytes": 27743272,
+            "file": "executor-v0.0.82-x86_64-unknown-linux-gnu",
+            "kind": "executor",
+            "sha256": "f05f3be7fbdf7e86268317485b0a3637ef33730c2ecc3794648b6db99adef3e3"
+          },
+          {
+            "bytes": 58837048,
+            "file": "control-plane-v0.0.82-x86_64-unknown-linux-gnu",
+            "kind": "control-plane",
+            "sha256": "752d792eeecde2c037b3b4392f18814bf103ce026713ad6dba3f171575a6e534"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "x86_64-unknown-linux-gnu",
+        "version": "0.0.82"
+      },
+      {
+        "components": [
+          {
+            "bytes": 17467392,
+            "file": "ferrun-v0.0.82-x86_64-pc-windows-msvc.exe",
+            "kind": "ferrun",
+            "sha256": "51909ab81a917c9e6f1e91a4d10a094c299bd6b1fca0f0cd747ce515a8662759"
+          },
+          {
+            "bytes": 22944768,
+            "file": "executor-v0.0.82-x86_64-pc-windows-msvc.exe",
+            "kind": "executor",
+            "sha256": "685c1ff7839a169b9b88dbbf7da9d171e9560bb6407308d3a2a4e691cfd0b622"
+          },
+          {
+            "bytes": 51857408,
+            "file": "control-plane-v0.0.82-x86_64-pc-windows-msvc.exe",
+            "kind": "control-plane",
+            "sha256": "e54c3c429371ff04fa92423511240f25319a63d1d50ca725dc4de27fd7b78283"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "x86_64-pc-windows-msvc",
+        "version": "0.0.82"
+      },
+      {
+        "components": [
+          {
+            "bytes": 16796512,
+            "file": "ferrun-v0.0.82-aarch64-apple-darwin",
+            "kind": "ferrun",
+            "sha256": "e9b0db7d158546f59f473b2964f81e6166d42cd1acf584c660997a75df1538a7"
+          },
+          {
+            "bytes": 23204384,
+            "file": "executor-v0.0.82-aarch64-apple-darwin",
+            "kind": "executor",
+            "sha256": "ed1fb7f234f22a49f1a503b26e991345b0922c56002c7f4876beb00ca242f64f"
+          },
+          {
+            "bytes": 50526624,
+            "file": "control-plane-v0.0.82-aarch64-apple-darwin",
+            "kind": "control-plane",
+            "sha256": "84e6892a25ad677244dfd0163fdff9811ac429385ac2464b267e0bec6a543647"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "aarch64-apple-darwin",
+        "version": "0.0.82"
+      },
+      {
+        "components": [
+          {
+            "bytes": 14483456,
+            "file": "ferrun-v0.0.82-aarch64-pc-windows-msvc.exe",
+            "kind": "ferrun",
+            "sha256": "592c85b81dc8ace5e2096f763c5473779ff1591070844fc8c5218a5c12638a83"
+          },
+          {
+            "bytes": 18836992,
+            "file": "executor-v0.0.82-aarch64-pc-windows-msvc.exe",
+            "kind": "executor",
+            "sha256": "60127cbddbe8a19b41499475eb1430a9e200edc2a9687da73db544508931ea51"
+          },
+          {
+            "bytes": 42375168,
+            "file": "control-plane-v0.0.82-aarch64-pc-windows-msvc.exe",
+            "kind": "control-plane",
+            "sha256": "704cbc01744217e0c582f71efb1778c31ef8ab43af01d9fd7b58620a775b0d4d"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "aarch64-pc-windows-msvc",
+        "version": "0.0.82"
+      },
+      {
+        "components": [
+          {
+            "bytes": 20795072,
+            "file": "ferrun-v0.0.82-aarch64-unknown-linux-gnu",
+            "kind": "ferrun",
+            "sha256": "c79c9608eee8dcefff5a9677011e072046108361754de2dbfa892bf11d583c0d"
+          },
+          {
+            "bytes": 28237392,
+            "file": "executor-v0.0.82-aarch64-unknown-linux-gnu",
+            "kind": "executor",
+            "sha256": "a99a2cf5ab3f3ee99041563b78f5fc884005c40656d1cf43839365eba24f479c"
+          },
+          {
+            "bytes": 57965744,
+            "file": "control-plane-v0.0.82-aarch64-unknown-linux-gnu",
+            "kind": "control-plane",
+            "sha256": "7ba24b8ec4db389c49b27c7b78b6ef0388eb328a82a4163fb7e60290f49b1124"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "aarch64-unknown-linux-gnu",
+        "version": "0.0.82"
+      },
+      {
+        "components": [
+          {
+            "bytes": 18254008,
+            "file": "ferrun-v0.0.82-x86_64-apple-darwin",
+            "kind": "ferrun",
+            "sha256": "19a2e5b9d1abe69fd1b05dde32c43b0efa3cfeeadade8cd7d83f60effaea8a42"
+          },
+          {
+            "bytes": 24794824,
+            "file": "executor-v0.0.82-x86_64-apple-darwin",
+            "kind": "executor",
+            "sha256": "c1810800696a7ac7247e7b18de6f2dc6a4345624e16c689c57870422e11b5537"
+          },
+          {
+            "bytes": 54255128,
+            "file": "control-plane-v0.0.82-x86_64-apple-darwin",
+            "kind": "control-plane",
+            "sha256": "fccdd6b822579d98c75bbf9b459b6811f54234c818a16efbd7a85253a9056352"
+          }
+        ],
+        "runner_version": "2.338.2",
+        "source_commit": "f667190e72a941ac3cf425eea5a084a7e6cbe180",
+        "stable": true,
+        "target": "x86_64-apple-darwin",
+        "version": "0.0.82"
+      }
+    ]
+  },
+  "signature": "ARmHnJJs8rZWyIZuZ07f1y79ZukrB25fXnkCbvQEYxJbsT06ZferrUtzfr3U6wjlbDfyTb5YIRbCxmcCconZNY51fgUhkxAFUQmV/6DX1PG7o+/luYYmaaqBH6+dN4uU+ClLP0xdjvQAkw3HNUjN8E8Om0HVagEYMwSv+JGLg4FbUwHlETTmbGohOhRBqYzleoxe2R5kGEM3C9HOBzrRse0cvuGV/UTeP6dNduqduAWcfFabOczw8NFBxK0pKXTVpUO3k9OzW/sMLDeBQSRpnMWmccr+p5Lf/pr/6td69+7fMPG2g79PXQ8z9uulDYK0iC+pmciZoYUlc2tklOZojg=="
+}

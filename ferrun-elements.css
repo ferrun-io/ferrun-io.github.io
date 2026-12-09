@@ -210,6 +210,147 @@ th {
   font-weight: var(--ferrun-heading-weight);
   color: var(--ferrun-color-muted);
 }
+/* Collection tables use a finite, view-defined floor and fixed column tracks.
+   The containing region scrolls; long values wrap inside their tracks. */
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.collection-table {
+  min-width: 0;
+  container-type: inline-size;
+  border: var(--ferrun-border-width) solid var(--ferrun-color-border);
+  border-radius: var(--ferrun-space-8);
+  background: light-dark(
+    var(--ferrun-color-surface-subtle),
+    var(--ferrun-color-surface)
+  );
+}
+.collection-scroll {
+  border-radius: inherit;
+}
+.collection-table table {
+  table-layout: fixed;
+  min-width: var(--collection-min-width, 0);
+  margin: 0;
+}
+.collection-table :is(th, td) {
+  padding: var(--ferrun-space-12) var(--ferrun-space-16);
+  vertical-align: middle;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.collection-table thead {
+  font-size: var(--ferrun-text-body);
+  line-height: var(--ferrun-leading-body);
+}
+.collection-table thead th {
+  font-weight: 500;
+}
+.collection-table tbody th {
+  color: var(--ferrun-color-text);
+  font-size: var(--ferrun-text-body);
+  line-height: var(--ferrun-leading-body);
+  font-weight: normal;
+}
+.collection-table tbody td {
+  color: var(--ferrun-color-muted);
+}
+.collection-table tbody th > a {
+  color: var(--ferrun-color-text);
+  text-decoration: none;
+}
+.collection-table tbody th > a:is(:hover, :focus-visible) {
+  text-decoration: underline;
+}
+.collection-table tbody tr:last-child > * {
+  border-bottom: 0;
+}
+.collection-table small {
+  display: block;
+  font-size: var(--ferrun-text-secondary);
+  line-height: var(--ferrun-leading-secondary);
+  color: var(--ferrun-color-muted);
+  font-weight: normal;
+}
+.collection-table th:has(> .collection-sort) {
+  padding-block: var(--ferrun-space-4);
+}
+.collection-sort {
+  display: inline-flex;
+  gap: var(--ferrun-space-4);
+  align-items: center;
+  min-height: var(--ferrun-control-size);
+  color: inherit;
+  text-decoration: none;
+  font-weight: 500;
+}
+.collection-sort-icon {
+  width: 0.875rem;
+  height: 0.875rem;
+  flex-shrink: 0;
+}
+.collection-sort:is(:hover, :focus-visible),
+th[aria-sort] > .collection-sort {
+  color: var(--ferrun-color-text);
+}
+.collection-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ferrun-space-8) var(--ferrun-space-16);
+  padding: var(--ferrun-space-12) var(--ferrun-space-16);
+  border-top: var(--ferrun-border-width) solid var(--ferrun-color-border);
+  color: var(--ferrun-color-muted);
+  font-size: var(--ferrun-text-body);
+  line-height: var(--ferrun-leading-body);
+}
+/* Segmented pager: one border, square adjoining segments, current page in the
+   raised surface. Controls retain Ferrun's accessible target size. */
+.collection-pages {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  border: var(--ferrun-border-width) solid var(--ferrun-color-control-border);
+  border-radius: var(--ferrun-radius-control);
+}
+.collection-pages :is(a, span) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ferrun-space-4);
+  min-height: var(--ferrun-control-size);
+  min-width: var(--ferrun-control-size);
+  padding-inline: var(--ferrun-space-12);
+  border: 0;
+  border-radius: 0;
+  border-inline-end: var(--ferrun-border-width) solid var(--ferrun-color-control-border);
+  background: transparent;
+  color: var(--ferrun-color-muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.collection-pages :last-child {
+  border-inline-end: 0;
+}
+.collection-pages [aria-current='page'] {
+  background: var(--ferrun-color-surface);
+  color: var(--ferrun-color-text);
+}
+.collection-pages a:is(:hover, :focus-visible) {
+  background: var(--ferrun-color-surface-subtle);
+  color: var(--ferrun-color-text);
+}
+.collection-pages svg {
+  width: 1rem;
+  height: 1rem;
+}
+.collection-table .collection-empty {
+  padding: var(--ferrun-space-16);
+  margin: 0;
+  color: var(--ferrun-color-muted);
+}
 dt {
   font-weight: var(--ferrun-heading-weight);
 }
@@ -274,6 +415,7 @@ input[type='button'],
 input[type='submit'],
 input[type='reset'],
 a.button-primary,
+a.button-secondary,
 [role='button'] {
   display: inline-flex;
   align-items: center;
@@ -293,12 +435,14 @@ a.button-primary,
 button:hover,
 input:is([type='button'], [type='submit'], [type='reset']):hover,
 a.button-primary:hover,
+a.button-secondary:hover,
 [role='button']:hover {
   border-color: var(--ferrun-color-action-hover);
   background: var(--ferrun-color-action-hover);
   color: var(--ferrun-color-action-text);
 }
 button.button-secondary,
+a.button-secondary,
 [role='button'].button-secondary {
   background: transparent;
   border-color: var(--ferrun-color-control-border);
@@ -306,6 +450,7 @@ button.button-secondary,
   box-shadow: none;
 }
 button.button-secondary:hover,
+a.button-secondary:hover,
 [role='button'].button-secondary:hover {
   border-color: var(--ferrun-color-muted);
   color: var(--ferrun-color-text);
@@ -560,4 +705,190 @@ a:hover {
   margin: 0;
   padding: 0;
   overflow-wrap: anywhere;
+}
+
+.collection-update {
+  color: var(--ferrun-color-muted);
+  font-size: var(--ferrun-text-body);
+}
+[data-collection-view][data-collection-loading='filter'] .collection-table {
+  visibility: hidden;
+}
+[data-collection-view][data-collection-loading='page'] .collection-table,
+[data-collection-view][data-collection-loading='sort'] .collection-table,
+[data-collection-view][data-collection-loading='search'] .collection-table {
+  opacity: 0.5;
+}
+
+/* The collection toolbar arranges search, select and compact facet pills.
+   Labels stay available to assistive technology. */
+.collection-toolbar {
+  margin-block-end: var(--ferrun-space-16);
+}
+.collection-toolbar:has(.collection-facets),
+.collection-toolbar:has(+ .collection-facets) {
+  margin-block-end: var(--ferrun-space-8);
+}
+.filter-toolbar.collection-filters {
+  margin: 0;
+  gap: var(--ferrun-space-8);
+  align-items: center;
+}
+.collection-search,
+.collection-select {
+  position: relative;
+  min-width: 0;
+}
+.collection-search input {
+  padding-inline-start: 2.25rem;
+}
+.collection-search-icon {
+  position: absolute;
+  inset-inline-start: var(--ferrun-space-12);
+  top: 50%;
+  width: 1rem;
+  height: 1rem;
+  transform: translateY(-50%);
+  color: var(--ferrun-color-muted);
+  pointer-events: none;
+}
+.collection-select select {
+  padding-inline-end: var(--ferrun-space-32);
+}
+[data-collection-enhanced]
+  [data-collection-view]:not([data-collection-error])
+  .collection-filters[data-collection-auto-submit='true']
+  .collection-submit {
+  display: none;
+}
+.collection-facets {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ferrun-space-8);
+  margin-block-start: var(--ferrun-space-4);
+}
+.collection-facet {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--ferrun-control-size);
+  text-decoration: none;
+  color: var(--ferrun-color-muted);
+}
+.collection-facet-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 1.5rem;
+  padding-inline: 0.625rem;
+  border: var(--ferrun-border-width) solid var(--ferrun-color-control-border);
+  border-radius: 999px;
+  font-size: var(--ferrun-text-secondary);
+  line-height: var(--ferrun-leading-secondary);
+  font-weight: 500;
+}
+.collection-facet:is(:hover, :focus-visible, [aria-current='true'])
+  .collection-facet-pill {
+  background: var(--ferrun-color-surface-subtle);
+  color: var(--ferrun-color-text);
+}
+.collection-facet[aria-current='true'] .collection-facet-pill {
+  border-color: var(--ferrun-color-link);
+}
+.collection-facet-dot {
+  width: 0.375rem;
+  height: 0.375rem;
+  border-radius: 50%;
+  background: var(--ferrun-color-muted);
+}
+.collection-facet-dot[data-tone='info'] {
+  background: var(--ferrun-color-link);
+}
+.collection-facet-dot[data-tone='success'] {
+  background: var(--ferrun-color-success);
+}
+.collection-facet-dot[data-tone='danger'] {
+  background: var(--ferrun-color-danger);
+}
+.collection-facet-dot[data-tone='warning'] {
+  background: var(--ferrun-color-warning);
+}
+.collection-clear {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--ferrun-space-4);
+  min-height: var(--ferrun-control-size);
+  margin-inline-start: auto;
+  padding-inline: var(--ferrun-space-12);
+  border-radius: var(--ferrun-radius-control);
+  color: var(--ferrun-color-muted);
+  font-size: var(--ferrun-text-secondary);
+  font-weight: 500;
+  text-decoration: none;
+}
+.collection-clear svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+.collection-clear:is(:hover, :focus-visible) {
+  background: var(--ferrun-color-surface-subtle);
+  color: var(--ferrun-color-text);
+}
+@media (min-width: 48rem) {
+  .filter-toolbar.collection-filters > .collection-search:has(input) {
+    flex: 1 1 12rem;
+    max-width: none;
+  }
+  .filter-toolbar.collection-filters > .collection-select {
+    flex: 0 0 14rem;
+  }
+}
+
+.collection-summary {
+  color: var(--ferrun-color-muted);
+  font-size: var(--ferrun-text-body);
+  margin-block: 0 var(--ferrun-space-24);
+}
+.collection-pages [aria-disabled='true'] {
+  opacity: 0.5;
+}
+
+/* Only redundant scalar metadata or a linked full name may be clipped in a
+   roomy overview. At narrow widths or enlarged root text, wrap values. */
+@container (min-width: 64rem) {
+  .collection-clip {
+    display: block;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+.collection-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.125rem 0.625rem;
+  font-size: var(--ferrun-text-secondary);
+  line-height: var(--ferrun-leading-secondary);
+  font-weight: 500;
+  color: var(--ferrun-color-muted);
+  background: var(--ferrun-color-surface);
+}
+.collection-badge[data-tone='success'] {
+  color: var(--ferrun-color-success);
+  background: color-mix(
+    in srgb,
+    var(--ferrun-color-success) 10%,
+    var(--ferrun-color-surface)
+  );
+}
+.collection-badge[data-tone='danger'] {
+  color: var(--ferrun-color-danger);
+  background: color-mix(
+    in srgb,
+    var(--ferrun-color-danger) 10%,
+    var(--ferrun-color-surface)
+  );
 }

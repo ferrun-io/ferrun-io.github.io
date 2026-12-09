@@ -58,7 +58,6 @@ site and standalone log example load it through their own asset entry points.
   --ferrun-control-size: 40px;
   --ferrun-detail-width: 48rem;
   --ferrun-detail-field-basis: 12rem;
-  --ferrun-run-name-basis: 12rem;
   --ferrun-split-primary-min-rem: 12;
   --ferrun-split-secondary-min-rem: 18;
   --ferrun-waterfall-label-default: 55cqw;
