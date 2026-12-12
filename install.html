@@ -106,11 +106,12 @@ the release tool verifies the published package files.
         </p>
       </section>
       <section>
-        <h2>Update</h2>
+        <h2>Upgrade</h2>
         <p>
-          Run <code>ferrun update</code> for a managed installation. It waits for jobs
-          and reporting, saves a backup, and restarts the updated services. Update
-          notices do not change your installed version.
+          Drain active jobs with <code>ferrun drain</code>, wait for running jobs and
+          log reporting to finish, replace the binaries or container image while
+          preserving <code>--state-dir</code>, and resume with
+          <code>ferrun resume</code>.
         </p>
       </section>
       <section>

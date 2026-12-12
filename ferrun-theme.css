@@ -1,91 +1,154 @@
 /*
 Copyright (c) 2026 Ferrun contributors. All rights reserved.
 
-Responsibility: Define Ferrun's shared colours, fonts and control shapes.
+Responsibility: Define Ferrun's shared design tokens (colours, typography, spacing,
+layout frame and theme modes).
 Connections: The control panel embeds this stylesheet; the installer, release
-site and standalone log example load it through their own asset entry points.
+site, standalone log example and preview.html load it directly.
 */
 
-:root {
-  color-scheme: light dark;
-  --ferrun-color-page: #f8f9fb;
-  --ferrun-color-surface: #fff;
-  --ferrun-color-surface-subtle: #f1f3f6;
-  --ferrun-color-text: #292b33;
-  --ferrun-color-muted: #626773;
-  --ferrun-color-heading: #1c1c21;
-  --ferrun-color-border: #e2e5ec;
-  --ferrun-color-control-border: #858b99;
-  --ferrun-color-action: #27272d;
-  --ferrun-color-action-hover: #404047;
-  --ferrun-color-action-text: #fff;
-  --ferrun-color-link: #1761c7;
-  --ferrun-color-link-hover: #104ca0;
-  --ferrun-color-focus: rgb(23 97 199 / 28%);
-  --ferrun-color-success: #17734e;
-  --ferrun-color-danger: #bd3341;
-  --ferrun-color-warning: #926300;
-  --ferrun-color-selection: #e8efff;
-  --ferrun-color-shadow: rgb(24 24 27 / 8%);
-  --ferrun-font-sans: 'DM Sans', system-ui, 'Segoe UI', sans-serif;
-  --ferrun-font-mono: 'DM Mono', ui-monospace, monospace;
-  --ferrun-radius-control: 6px;
-  --ferrun-border-width: 1px;
-  --ferrun-leading-body: 1.25rem;
-  --ferrun-leading-output: 1.5rem;
-  --ferrun-leading-secondary: 1rem;
-  --ferrun-leading-heading: 1.5rem;
-  --ferrun-leading-title: 2rem;
-  --ferrun-leading-metric: 2rem;
-  --ferrun-leading-hero: 1.2;
-  --ferrun-line-height: var(--ferrun-leading-body);
-  --ferrun-space-4: 4px;
-  --ferrun-space-8: 8px;
-  --ferrun-space-12: 12px;
-  --ferrun-space-16: 16px;
-  --ferrun-space-24: 24px;
-  --ferrun-space-32: 32px;
-  --ferrun-text-title: 1.5rem;
-  --ferrun-text-hero: 3rem;
-  --ferrun-text-metric: 1.75rem;
-  --ferrun-text-heading: 1rem;
-  --ferrun-text-body: 0.875rem;
-  --ferrun-text-secondary: 0.75rem;
-  --ferrun-text-caption: 0.75rem;
-  --ferrun-heading-weight: 600;
-  --ferrun-title-line-height: var(--ferrun-leading-title);
-  --ferrun-heading-line-height: var(--ferrun-leading-heading);
-  --ferrun-control-size: 40px;
-  --ferrun-detail-width: 48rem;
-  --ferrun-detail-field-basis: 12rem;
-  --ferrun-split-primary-min-rem: 12;
-  --ferrun-split-secondary-min-rem: 18;
-  --ferrun-waterfall-label-default: 55cqw;
-  --ferrun-waterfall-label-max: 44rem;
-  --ferrun-detail-source-height: 16rem;
-  --ferrun-focus-width: 2px;
-  --ferrun-prose-width: 50ch;
-  --log-text: var(--ferrun-color-text);
-  --log-font-family: var(--ferrun-font-mono);
-  --log-font-size: var(--ferrun-text-body);
-  --log-secondary-size: var(--ferrun-text-secondary);
-  --log-secondary-line-height: var(--ferrun-leading-secondary);
-  --log-line-height: var(--ferrun-leading-output);
-  --log-background: var(--ferrun-color-surface);
-  --log-timestamp: var(--ferrun-color-muted);
-  --log-control-border: var(--ferrun-color-control-border);
-  --log-selection: var(--ferrun-color-selection);
-  --log-selection-text: var(--ferrun-color-text);
-  --log-tooltip-background: var(--ferrun-color-action);
-  --log-tooltip-text: var(--ferrun-color-action-text);
-}
+@layer ferrun.tokens, ferrun.elements, ferrun.components, ferrun.app;
 
-:root[data-theme='light'] {
-  color-scheme: light;
-}
+@layer ferrun.tokens {
+  :root {
+    color-scheme: light dark;
 
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme='light']) {
+    /* Palette & semantic colour tokens */
+    --ferrun-color-page: #f8f8f7;
+    --ferrun-color-surface: #fff;
+    --ferrun-color-surface-subtle: #efeff0;
+    --ferrun-color-text: #3f3f46;
+    --ferrun-color-muted: #71717a;
+    --ferrun-color-heading: #111111;
+    --ferrun-color-border: #e6e6e4;
+    --ferrun-color-control-border: #a1a1aa;
+    --ferrun-color-action: #111111;
+    --ferrun-color-action-hover: #27272a;
+    --ferrun-color-action-text: #f8f8f7;
+    --ferrun-color-link: #3b49df;
+    --ferrun-color-link-hover: #2f3bc4;
+    --ferrun-color-focus: rgb(59 73 223 / 28%);
+    --ferrun-color-success: #17734e;
+    --ferrun-color-danger: #bd3341;
+    --ferrun-color-warning: #926300;
+    --ferrun-color-selection: #e8eafe;
+    --ferrun-color-shadow: rgb(17 17 17 / 6%);
+    --ferrun-status-active: var(--ferrun-color-success);
+
+    /* Typography tokens */
+    --ferrun-font-sans: 'DM Sans', system-ui, 'Segoe UI', sans-serif;
+    --ferrun-font-mono: 'DM Mono', ui-monospace, monospace;
+    --ferrun-leading-body: 1.25rem;
+    --ferrun-leading-output: 1.5rem;
+    --ferrun-leading-secondary: 1rem;
+    --ferrun-leading-heading: 1.5rem;
+    --ferrun-leading-title: 2rem;
+    --ferrun-leading-metric: 2rem;
+    --ferrun-leading-hero: 1.2;
+    --ferrun-line-height: var(--ferrun-leading-body);
+    --ferrun-text-title: 1.5rem;
+    --ferrun-text-hero: 3rem;
+    --ferrun-text-metric: 1.75rem;
+    --ferrun-text-heading: 1rem;
+    --ferrun-text-body: 0.875rem;
+    --ferrun-text-secondary: 0.75rem;
+    --ferrun-text-caption: 0.75rem;
+    --ferrun-text-metadata: var(--ferrun-text-secondary);
+    --ferrun-text-section: var(--ferrun-text-heading);
+    --ferrun-heading-weight: 600;
+    --ferrun-title-line-height: var(--ferrun-leading-title);
+    --ferrun-heading-line-height: var(--ferrun-leading-heading);
+
+    /* Spacing, radii & shape tokens */
+    --ferrun-radius-control: 6px;
+    --ferrun-border-width: 1px;
+    --ferrun-focus-width: 2px;
+    --ferrun-space-4: 4px;
+    --ferrun-space-8: 8px;
+    --ferrun-space-12: 12px;
+    --ferrun-space-16: 16px;
+    --ferrun-space-24: 24px;
+    --ferrun-space-32: 32px;
+    --ferrun-control-size: 40px;
+
+    /* Shared layout & component geometry tokens */
+    --ferrun-content-reading: 720px;
+    --ferrun-content-wide: 1160px;
+    --content-reading: var(--ferrun-content-reading);
+    --content-wide: var(--ferrun-content-wide);
+    --ferrun-page-gutter: var(--ferrun-space-16);
+    --ferrun-section-gap: var(--ferrun-space-24);
+    --ferrun-brand-basis: 18rem;
+    --ferrun-filter-basis: 12rem;
+    --ferrun-filter-search-width: 24rem;
+    --ferrun-form-panel-width: 22rem;
+    --ferrun-label-width: 9rem;
+    --ferrun-chart-height: 12rem;
+    --ferrun-chart-sparse-height: 10rem;
+    --ferrun-footer-height: calc(
+      var(--ferrun-space-24) + var(--ferrun-space-8) + var(--ferrun-border-width)
+    );
+    --ferrun-detail-width: 48rem;
+    --ferrun-detail-field-basis: 12rem;
+    --ferrun-split-primary-min-rem: 12;
+    --ferrun-split-secondary-min-rem: 18;
+    --ferrun-waterfall-label-default: 55cqw;
+    --ferrun-waterfall-label-max: 44rem;
+    --ferrun-detail-source-height: 16rem;
+    --ferrun-prose-width: 50ch;
+
+    /* Log viewer tokens */
+    --log-text: var(--ferrun-color-text);
+    --log-font-family: var(--ferrun-font-mono);
+    --log-font-size: var(--ferrun-text-body);
+    --log-secondary-size: var(--ferrun-text-secondary);
+    --log-secondary-line-height: var(--ferrun-leading-secondary);
+    --log-line-height: var(--ferrun-leading-output);
+    --log-background: var(--ferrun-color-surface);
+    --log-timestamp: var(--ferrun-color-muted);
+    --log-control-border: var(--ferrun-color-control-border);
+    --log-selection: var(--ferrun-color-selection);
+    --log-selection-text: var(--ferrun-color-text);
+    --log-tooltip-background: var(--ferrun-color-action);
+    --log-tooltip-text: var(--ferrun-color-action-text);
+  }
+
+  @media (min-width: 48rem) {
+    :root {
+      --ferrun-page-gutter: var(--ferrun-space-32);
+    }
+  }
+
+  :root[data-theme='light'] {
+    color-scheme: light;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme='light']) {
+      --ferrun-color-page: #151519;
+      --ferrun-color-surface: #1d1d23;
+      --ferrun-color-surface-subtle: #26262e;
+      --ferrun-color-text: #e1e2e8;
+      --ferrun-color-muted: #a0a3b1;
+      --ferrun-color-heading: #fafaff;
+      --ferrun-color-border: #34343e;
+      --ferrun-color-control-border: #707080;
+      --ferrun-color-action: #e9e9ef;
+      --ferrun-color-action-hover: #fff;
+      --ferrun-color-action-text: #1c1c21;
+      --ferrun-color-link: #8cafff;
+      --ferrun-color-link-hover: #bad0ff;
+      --ferrun-color-focus: rgb(140 175 255 / 32%);
+      --ferrun-color-success: #59cea0;
+      --ferrun-color-danger: #ff8c96;
+      --ferrun-color-warning: #e5bc65;
+      --ferrun-color-selection: #273550;
+      --ferrun-color-shadow: rgb(0 0 0 / 35%);
+    }
+  }
+
+  :root[data-theme='dark'] {
+    color-scheme: dark;
     --ferrun-color-page: #151519;
     --ferrun-color-surface: #1d1d23;
     --ferrun-color-surface-subtle: #26262e;
@@ -106,27 +169,4 @@ site and standalone log example load it through their own asset entry points.
     --ferrun-color-selection: #273550;
     --ferrun-color-shadow: rgb(0 0 0 / 35%);
   }
-}
-
-:root[data-theme='dark'] {
-  color-scheme: dark;
-  --ferrun-color-page: #151519;
-  --ferrun-color-surface: #1d1d23;
-  --ferrun-color-surface-subtle: #26262e;
-  --ferrun-color-text: #e1e2e8;
-  --ferrun-color-muted: #a0a3b1;
-  --ferrun-color-heading: #fafaff;
-  --ferrun-color-border: #34343e;
-  --ferrun-color-control-border: #707080;
-  --ferrun-color-action: #e9e9ef;
-  --ferrun-color-action-hover: #fff;
-  --ferrun-color-action-text: #1c1c21;
-  --ferrun-color-link: #8cafff;
-  --ferrun-color-link-hover: #bad0ff;
-  --ferrun-color-focus: rgb(140 175 255 / 32%);
-  --ferrun-color-success: #59cea0;
-  --ferrun-color-danger: #ff8c96;
-  --ferrun-color-warning: #e5bc65;
-  --ferrun-color-selection: #273550;
-  --ferrun-color-shadow: rgb(0 0 0 / 35%);
 }
